@@ -102,4 +102,7 @@ flask_video_portal_with_thumbnails_final/
 - 👤 Регистрация пользователей через e-mail.  
 - 🛡 Двухфакторная авторизация (2FA).  
 - ☁️ Хранение видео в **облаке (S3/MinIO)** вместо локальных файлов.   
-- 🎨 Более современный UI (Bootstrap/Tailwind).  
+- 🎨 Более современный UI (Bootstrap/Tailwind).
+
+---
+Разработчик PyTekh
